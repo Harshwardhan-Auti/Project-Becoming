@@ -11,6 +11,16 @@ The project serves as an evolving foundation for exploring gameplay programming,
 
 ---
 
+## Gameplay Showcase
+
+### Character Movement
+<img width="800" height="432" alt="Movements" src="https://github.com/user-attachments/assets/b9c1a141-67f7-495f-88c9-5184e2e445ac" />
+
+
+### Melee Combat
+<img width="800" height="450" alt="MeleeAttack" src="https://github.com/user-attachments/assets/be8ab06d-c927-45ac-bb92-d7db40648b08" />
+
+
 ## Features
 
 ### Character Movement
